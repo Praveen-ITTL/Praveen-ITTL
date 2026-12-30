@@ -34,22 +34,22 @@
 
 <!-- GOOGLE-BADGES:START -->
 <p align="left">
-  <img src="https://lh3.googleusercontent.com/a-/ALV-UjVZxsIywqnKBnCEdHYJ_wne_gEQws7q5v6QYjlVg5C7hvJqNUew=s240" alt="Profile photo" title="Profile photo" width="80" height="80" />
-  <img src="https://www.gstatic.com/googledevelopers/profile/badges/nvidia-developer/badge.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="https://www.gstatic.com/googledevelopers/profile/badges/community/gdg/chapter/badge.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="https://www.gstatic.com/googledevelopers/profile/badges/playlists/solutions/compass/view/badge.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="https://www.gstatic.com/googledevelopers/profile/badges/codelabs/first-codelab/badge.svg" alt="25+" title="25+" width="80" height="80" />
-  <img src="https://www.gstatic.com/googledevelopers/profile/badges/profile/created-profile/created_profile.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="https://www.gstatic.com/googledevelopers/profile/badges/community/sdlcagents/gca-agents/badge.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="https://www.gstatic.com/googledevelopers/profile/badges/playlists/accelerated-machine-learning-with-google-cloud-and-nvidia/badge.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="https://www.gstatic.com/googledevelopers/profile/badges/community/gear/arcade/badge.png" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="https://www.gstatic.com/googledevelopers/profile/badges/community/innovators/cloud/innovators_plus/badge.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="https://www.gstatic.com/googledevelopers/profile/badges/community/get-certified/notification-edition-3/badge.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="https://www.gstatic.com/googledevelopers/profile/badges/playlists/solutions/data-connect-grounded-agents/view/badge.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="https://www.gstatic.com/googledevelopers/profile/badges/playlists/solutions/compass/action/badge.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="https://www.gstatic.com/googledevelopers/profile/badges/playlists/solutions/compass/quiz/badge.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="https://www.gstatic.com/googledevelopers/profile/badges/playlists/solutions/compass/learn/badge.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="https://www.gstatic.com/googledevelopers/profile/badges/community/get-certified/badge.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="https://www.gstatic.com/googledevelopers/profile/badges/community/gear/badge.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_01.png" alt="Profile photo" title="Profile photo" width="80" height="80" />
+  <img src="./badges/badge_02.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_03.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_04.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_05.svg" alt="25+" title="25+" width="80" height="80" />
+  <img src="./badges/badge_06.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_07.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_08.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_09.png" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_10.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_11.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_12.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_13.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_14.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_15.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_16.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_17.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
 </p>
 <!-- GOOGLE-BADGES:END -->
