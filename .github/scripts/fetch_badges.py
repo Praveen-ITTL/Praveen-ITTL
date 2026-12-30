@@ -1,11 +1,13 @@
 import os
 import re
+import urllib.request
 from playwright.sync_api import sync_playwright
 
 PROFILE_URL = os.environ.get(
     "GOOGLE_PROFILE_URL", "https://me.developers.google.com/u/npraveenkumar"
 )
 README_PATH = "README.md"
+BADGES_DIR = "badges"
 START_MARKER = "<!-- GOOGLE-BADGES:START -->"
 END_MARKER = "<!-- GOOGLE-BADGES:END -->"
 
@@ -43,6 +45,22 @@ def fetch_badges(url: str) -> list[dict]:
         )
         browser.close()
         return badges
+
+
+def download_badges(badges: list[dict]) -> list[dict]:
+    os.makedirs(BADGES_DIR, exist_ok=True)
+    local_badges = []
+    for idx, b in enumerate(badges, start=1):
+        src = b["src"]
+        ext = ".svg" if ".svg" in src.lower() else ".png"
+        filename = f"badge_{idx:02d}{ext}"
+        filepath = os.path.join(BADGES_DIR, filename)
+        try:
+            urllib.request.urlretrieve(src, filepath)
+            local_badges.append({"src": f"./{BADGES_DIR}/{filename}", "title": b["title"]})
+        except Exception as e:
+            print(f"Failed to download {src}: {e}")
+    return local_badges
 
 
 def build_section(badges: list[dict]) -> str:
@@ -89,6 +107,7 @@ def update_readme(section: str) -> bool:
 if __name__ == "__main__":
     badges = fetch_badges(PROFILE_URL)
     print(f"Fetched {len(badges)} badge(s).")
-    section = build_section(badges)
+    local_badges = download_badges(badges)
+    section = build_section(local_badges)
     changed = update_readme(section)
     print(f"README updated: {changed}")
