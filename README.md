@@ -41,8 +41,8 @@
   <img src="./badges/badge_05.svg" alt="25+" title="25+" width="80" height="80" />
   <img src="./badges/badge_06.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
   <img src="./badges/badge_07.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="./badges/badge_08.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="./badges/badge_09.png" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_08.png" alt="Google Badge" title="Google Badge" width="80" height="80" />
+  <img src="./badges/badge_09.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
   <img src="./badges/badge_10.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
   <img src="./badges/badge_11.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
   <img src="./badges/badge_12.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
@@ -50,6 +50,5 @@
   <img src="./badges/badge_14.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
   <img src="./badges/badge_15.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
   <img src="./badges/badge_16.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
-  <img src="./badges/badge_17.svg" alt="Google Badge" title="Google Badge" width="80" height="80" />
 </p>
 <!-- GOOGLE-BADGES:END -->
